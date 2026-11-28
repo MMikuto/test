@@ -1,6 +1,9 @@
 .DS_Store
 node_modules
 /dist
+php_api/final_db.sql
+php_api/uploads/*
+!php_api/uploads/.gitkeep
 
 
 # local env files
